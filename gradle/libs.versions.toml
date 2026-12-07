@@ -4,7 +4,7 @@ target-sdk = "37"
 compile-sdk = "37"
 compile-minor = "2"
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 coroutines = "1.11.0"
 serialization = "1.13.0"
 android = "9.5.3"
